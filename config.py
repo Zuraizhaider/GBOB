@@ -29,3 +29,6 @@ TRAFFIC_PREMIUM = int(os.getenv("TRAFFIC_PREMIUM", "50000"))
 
 # ── Business margins ──────────────────────────────────────
 CLIENT_MARGIN = float(os.getenv("CLIENT_MARGIN", "1.5"))   # charge client 1.5× site price
+
+# ── Bot name ──────────────────────────────────────────────
+BOT_NAME = os.getenv("BOT_NAME", "Guest Post Agent")
